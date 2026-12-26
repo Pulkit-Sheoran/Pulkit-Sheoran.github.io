@@ -11,7 +11,7 @@ linkedin_username: "Pulkit Sheoran"
 arxiv_author_url: "https://arxiv.org/a/0009-0001-3072-0995.html"
 
 # Split email to keep bots from scraping a plain mailto link
-email_user: "pulkkitsheoran022[at]gmail.com"
+email_user: "pulkitsheoran022"
 email_domain: "gmail.com"
 
 # Exclude source notes from published site
