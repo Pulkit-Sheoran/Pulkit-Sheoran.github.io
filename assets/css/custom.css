@@ -115,16 +115,16 @@ table th {
 
 /* Fixed dark left sidebar */
 #header {
-  background-color: var(--bg-sidebar);
+  background-color: var(--bg-main);
   background-image:
-    linear-gradient(180deg, rgba(11, 12, 14, 0.52) 0%, rgba(11, 12, 14, 0.72) 58%, rgba(11, 12, 14, 0.94) 100%),
-    linear-gradient(90deg, rgba(14, 15, 18, 0) 68%, rgba(14, 15, 18, 0.85) 100%),
+    linear-gradient(90deg, rgba(14, 15, 18, 0) 45%, rgba(14, 15, 18, 0.72) 82%, rgba(14, 15, 18, 1) 100%),
+    linear-gradient(180deg, rgba(14, 15, 18, 0.50) 0%, rgba(14, 15, 18, 0.68) 54%, rgba(14, 15, 18, 0.94) 84%, rgba(14, 15, 18, 1) 100%),
     url("../../images/bg.jpg");
   background-attachment: scroll, scroll, scroll;
-  background-position: top left, top left, center bottom;
+  background-position: top left, top left, center center;
   background-repeat: no-repeat, no-repeat, no-repeat;
   background-size: 100% 100%, 100% 100%, cover;
-  border-right: 1px solid rgba(236, 226, 208, 0.08);
+  border-right: none;
 }
 
 #header .image.avatar {
@@ -582,40 +582,62 @@ details.bibtex pre {
 }
 
 /* Mobile & tablet refinements */
-/* Mobile & tablet refinements */
-@media screen and (max-width: 980px) {
+@media screen and (min-width: 981px) {
   #header {
-    background-image:
-      linear-gradient(180deg, rgba(11, 12, 14, 0.52) 0%, rgba(11, 12, 14, 0.9) 100%),
-      url("../../images/bg.jpg");
-    background-attachment: scroll, scroll;
-    background-position: top left, center center;
-    background-repeat: no-repeat, no-repeat;
-    background-size: 100% 100%, cover;
-    border-right: none;
-    border-bottom: 1px solid var(--border-subtle);
-  }
-  #footer .icons {
-    justify-content: center;
-  }
-  #main {
-    padding-top: 2em;
-  }
-  .site-nav {
-    gap: 0.5rem 1.05rem;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  .highlights-list li {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 30%;
+    min-width: 270px;
+    max-width: 390px;
+    height: 100vh;
+    height: 100dvh;
+    padding: 4em 2.75em 2.5em 2.75em;
+    display: flex;
     flex-direction: column;
-    gap: 0.2rem;
+    justify-content: space-between;
+    overflow-y: auto;
+    box-sizing: border-box;
   }
-  .contact-card {
-    grid-template-columns: 1fr;
-    gap: 0.35rem;
+
+  #header > .inner {
+    width: 100%;
+    flex: 0 0 auto;
   }
-  .cv-frame {
-    height: 460px;
+
+  #header > #footer {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    margin: 2em 0 0 0;
+    padding: 0;
+    background: transparent !important;
+    background-image: none !important;
+    border-top: none !important;
+    box-shadow: none !important;
+  }
+
+  #main {
+    margin-left: clamp(270px, 30%, 390px);
+    width: calc(100% - clamp(270px, 30%, 390px));
+    max-width: none;
+    min-height: 100vh;
+    padding: 2.75em clamp(2.5em, 5vw, 5.5em) 4em clamp(2.5em, 5vw, 5.5em);
+    box-sizing: border-box;
+  }
+
+  #main > .site-nav {
+    max-width: 68rem;
+    margin: 0 auto 2.2rem auto;
+  }
+
+  #main > section {
+    max-width: 68rem;
+    margin: 2.6em auto 0 auto;
+  }
+
+  #main > section.first-section {
+    margin-top: 1.6em;
   }
 }
