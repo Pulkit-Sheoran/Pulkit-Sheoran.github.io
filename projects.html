@@ -7,17 +7,16 @@ math: true
 
 <section id="two" class="first-section">
   <h2>Research Projects</h2>
-  <p>Click any thumbnail to inspect figures in lightbox view.</p>
+  <p>Click any figure on the photon escape fraction project to inspect it in lightbox view.</p>
 
-  <div class="row">
-    <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/thesis_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/thesis_thumb.jpg' | relative_url }}" alt="Master's thesis on Lyman-alpha and metal forests" />
-      </a>
+  <ul class="entry-list">
+    <li class="entry-item">
       <h3>Master's Thesis: Reionization-Era Lyman-$\alpha$ &amp; Metal Forests</h3>
+      <div class="entry-meta">
+        <strong>Jul 2026 – Present</strong> · IPMU, Japan (Remote) &amp; IACS, Kolkata ·
+        Advisors: Dr. Enrico Garaldi &amp; Dr. Sumanta Chakraborty
+      </div>
       <p>
-        <strong>Jul 2026 – Present</strong> · IPMU, Japan (Remote) &amp; IACS, Kolkata<br />
-        Advisors: Dr. Enrico Garaldi &amp; Dr. Sumanta Chakraborty.<br />
         Studying the physical properties of the Lyman-$\alpha$ and metal forests
         in radiative-transfer simulations (THESAN) and observations using CLOUDY.
       </p>
@@ -26,16 +25,15 @@ math: true
         <span class="tag">CLOUDY</span>
         <span class="tag">Metal Forests</span>
       </div>
-    </article>
+    </li>
 
-    <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/thesan_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/thesan_thumb.jpg' | relative_url }}" alt="Damping wings in the Lyman-alpha forest" />
-      </a>
+    <li class="entry-item">
       <h3>Damping Wings in the Lyman-$\alpha$ Forest</h3>
+      <div class="entry-meta">
+        <strong>May 2026 – Present</strong> · IPMU, Japan (Online) ·
+        Advisor: Dr. Enrico Garaldi
+      </div>
       <p>
-        <strong>May 2026 – Present</strong> · IPMU, Japan (Online)<br />
-        Advisor: Dr. Enrico Garaldi.<br />
         Analysed THESAN lines of sight, halo catalogs, and the Galaxy Lyman-$\alpha$
         Cross-Correlation (GaLaCC); wrote code to identify and stack spectral
         troughs alongside neutral fraction, temperature, and photo-ionization rate.
@@ -45,36 +43,47 @@ math: true
         <span class="tag">GaLaCC</span>
         <span class="tag">Ly-$\alpha$</span>
       </div>
-    </article>
+    </li>
 
-    <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/fesc_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/fesc_thumb.jpg' | relative_url }}" alt="Photon escape fraction modeling plot" />
-      </a>
+    <li class="entry-item work-item">
       <h3>Photon Escape Fraction during Reionization</h3>
+      <div class="entry-meta">
+        <strong>May 2025 – November 2026</strong> · University of Maryland (Online) ·
+        Advisor: Dr. Ankita Bera
+      </div>
       <p>
-        <strong>May 2025 – Present</strong> · University of Maryland (Online)<br />
-        Advisor: Dr. Ankita Bera.<br />
-        Fitted analytical EoR models (colossus) to neutral fraction, optical depth,
-        and emissivity data via large-scale MCMC (emcee) on PSC Bridges-2 (SLURM).
-        Integrated best-fit $f_{\mathrm{esc}}(z, M_h)$ parameters into SimFast21
-        for 21-cm brightness temperature and ionization history simulations.
+        Fitted analytical escape fraction and EoR models (colossus) to neutral fraction,
+        optical depth, ionizing emissivity, and UV luminosity function data via MCMC
+        (emcee) on PSC Bridges-2 (SLURM). Integrated best-fit $f_{\mathrm{esc}}$
+        parameters into SimFast21 to obtain the reionization morphology.
       </p>
+
+      <div class="project-plots">
+        <a href="{{ '/images/projects/fesc_evolution.jpg' | relative_url }}" class="image project-plot" title="Photon escape fraction evolution as a function of redshift">
+          <img src="{{ '/images/projects/fesc_evolution.jpg' | relative_url }}" alt="Photon escape fraction evolution as a function of redshift" />
+        </a>
+        <a href="{{ '/images/projects/fpk_matched_xHI_abs_ratio.jpg' | relative_url }}" class="image project-plot" title="21-cm dimensionless power spectrum">
+          <img src="{{ '/images/projects/fpk_matched_xHI_abs_ratio.jpg' | relative_url }}" alt="21-cm dimensionless power spectrum" />
+        </a>
+        <a href="{{ '/images/projects/xHII_slices_fesc_mass_red_L128N256.jpg' | relative_url }}" class="image project-plot" title="xHII slices for f_esc(z, M)">
+          <img src="{{ '/images/projects/xHII_slices_fesc_mass_red_L128N256.jpg' | relative_url }}" alt="xHII slices for f_esc(z, M)" />
+        </a>
+      </div>
+
       <div class="tag-row">
         <span class="tag">SimFast21</span>
         <span class="tag">emcee</span>
         <span class="tag">SLURM</span>
       </div>
-    </article>
+    </li>
 
-    <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/qso_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/qso_thumb.jpg' | relative_url }}" alt="Quasar SED fitting with CIGALE" />
-      </a>
+    <li class="entry-item">
       <h3>Quasar SED Fitting</h3>
+      <div class="entry-meta">
+        <strong>May – Aug 2024</strong> · TIFR, Mumbai ·
+        Advisor: Dr. Shadab Alam
+      </div>
       <p>
-        <strong>May – Aug 2024</strong> · TIFR, Mumbai<br />
-        Advisor: Dr. Shadab Alam.<br />
         Modeled quasar spectral energy distributions from broadband photometry with
         CIGALE, derived stellar mass and SFR, inspected $\chi^2$ and residual
         plots, and studied galaxy evolution via parameter estimation and population
@@ -85,8 +94,8 @@ math: true
         <span class="tag">QSOs</span>
         <span class="tag">SED</span>
       </div>
-    </article>
-  </div>
+    </li>
+  </ul>
 </section>
 
 <section>
