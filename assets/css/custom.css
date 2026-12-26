@@ -1,0 +1,408 @@
+/* === Dark Obsidian + Warm Cream Palette === */
+:root {
+  --bg-main: #121316;
+  --bg-sidebar: #0b0c0e;
+  --bg-surface: #191b1f;
+  --text-heading: #f5eedf;
+  --text-primary: #e2d8c5;
+  --text-muted: #a89e8c;
+  --text-dim: #7c7467;
+  --accent: #dfd0ae;
+  --accent-hover: #f7f1e3;
+  --border-subtle: rgba(236, 226, 208, 0.12);
+  --border-strong: rgba(223, 208, 174, 0.36);
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}
+
+/* Base colors & typography */
+html, body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+input, select, textarea {
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  background-color: var(--bg-surface);
+  border-color: var(--border-subtle);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-heading);
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+strong, b {
+  color: var(--text-heading);
+  font-weight: 600;
+}
+
+p, li {
+  color: var(--text-primary);
+}
+
+a {
+  color: var(--accent);
+  border-bottom: 1px dotted rgba(223, 208, 174, 0.4);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-hover) !important;
+  border-bottom-color: transparent;
+}
+
+/* Fixed dark left sidebar */
+#header {
+  background-color: var(--bg-sidebar);
+  background-image:
+    linear-gradient(180deg, rgba(11, 12, 14, 0.68) 0%, rgba(11, 12, 14, 0.90) 100%),
+    url("../../images/bg.jpg");
+  background-position: top left, center center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, cover;
+  border-right: 1px solid var(--border-subtle);
+}
+
+#header h1 {
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 1.05em;
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+#header h1 strong {
+  color: var(--text-heading);
+  font-family: var(--font-serif);
+  font-size: 1.55em;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+#header .sidebar-sub {
+  color: var(--accent);
+  font-size: 0.92em;
+}
+
+#header .image.avatar {
+  border: 2px solid var(--border-strong);
+}
+
+#footer .icons a {
+  color: var(--text-muted);
+  border-bottom: none;
+  font-size: 1.15em;
+}
+
+#footer .icons a:hover {
+  color: var(--accent-hover) !important;
+}
+
+#footer .copyright li {
+  color: var(--text-dim);
+  border-left-color: var(--border-subtle);
+}
+
+#footer .copyright a {
+  color: var(--text-muted);
+}
+
+/* Right main area */
+#main {
+  background-color: var(--bg-main);
+  padding-top: 2.5em;
+}
+
+#main > section {
+  border-top: 1px solid var(--border-subtle);
+  margin: 2.6em 0 0 0;
+  padding: 2.6em 0 0 0;
+}
+
+#main > section.first-section {
+  border-top: none;
+  margin-top: 1.8em;
+  padding-top: 0;
+}
+
+/* Single-line top navigation */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.45rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 2.2rem;
+}
+
+.site-nav a {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  border-bottom: 1.5px solid transparent;
+  padding-bottom: 0.25rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--text-heading) !important;
+}
+
+.site-nav a.active {
+  color: var(--text-heading);
+  border-bottom-color: var(--accent);
+}
+
+/* Buttons */
+.button,
+button,
+input[type="submit"],
+input[type="reset"],
+input[type="button"] {
+  background-color: transparent;
+  border: 1.5px solid var(--border-strong);
+  color: var(--text-heading) !important;
+  font-family: var(--font-body);
+  font-size: 0.85em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border-radius: 0.35em;
+}
+
+.button:hover,
+button:hover,
+input[type="submit"]:hover {
+  background-color: rgba(223, 208, 174, 0.09);
+  border-color: var(--accent);
+  color: var(--accent-hover) !important;
+}
+
+.button.primary,
+input[type="submit"].primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-main) !important;
+}
+
+.button.primary:hover,
+input[type="submit"].primary:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--bg-main) !important;
+}
+
+/* Project / Work cards (Strata poptrox grid) */
+.work-item h3 {
+  color: var(--text-heading);
+  font-size: 1.12em;
+  margin-bottom: 0.35em;
+}
+
+.work-item p {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.work-item .image.thumb {
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.work-item .image.thumb:before {
+  background: none;
+}
+
+.work-item .image.thumb:after {
+  border-color: var(--accent);
+  color: var(--text-heading);
+  background-color: rgba(18, 19, 22, 0.72);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.16rem 0.55rem;
+  border-radius: 3px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent);
+}
+
+/* Publications, Talks & Highlights lists */
+.entry-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.entry-item {
+  padding: 1.25rem 1.35rem;
+  margin-bottom: 1.1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+}
+
+.entry-item h3 {
+  font-size: 1.15em;
+  margin-bottom: 0.3rem;
+}
+
+.entry-meta {
+  color: var(--text-muted);
+  font-size: 0.88em;
+  margin-bottom: 0.55rem;
+}
+
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  font-size: 0.84em;
+  margin-top: 0.65rem;
+}
+
+/* Collapsible BibTeX block */
+details.bibtex {
+  margin-top: 0.7rem;
+}
+
+details.bibtex summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.82em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+details.bibtex pre {
+  margin: 0.65rem 0 0 0;
+  padding: 0.9rem 1rem;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  overflow-x: auto;
+  color: var(--text-primary);
+  font-size: 0.78em;
+  line-height: 1.5;
+}
+
+/* Highlights strip on Home */
+.highlights-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.highlights-list li {
+  display: flex;
+  gap: 1.1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.92em;
+}
+
+.highlights-list .hl-date {
+  min-width: 5.2rem;
+  color: var(--accent);
+  font-size: 0.82em;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-top: 0.15rem;
+}
+
+/* CV viewer frame */
+.cv-frame {
+  width: 100%;
+  height: 760px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+  background-color: var(--bg-surface);
+  margin-top: 1.2rem;
+}
+
+/* Contact cards */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.1rem;
+  margin-top: 1rem;
+}
+
+.contact-card {
+  padding: 1.2rem 1.35rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+}
+
+.contact-card h3 {
+  font-size: 0.85em;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+/* Dark poptrox lightbox tweaks */
+.poptrox-popup {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.75);
+}
+
+.poptrox-popup .caption {
+  background-color: rgba(11, 12, 14, 0.92);
+  color: var(--text-primary);
+}
+
+.poptrox-popup .closer:hover {
+  color: var(--accent-hover) !important;
+}
+
+/* Mobile refinements */
+@media screen and (max-width: 980px) {
+  #header {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  #main {
+    padding-top: 2em;
+  }
+  .site-nav {
+    gap: 0.5rem 1.05rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .highlights-list li {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .cv-frame {
+    height: 460px;
+  }
+}

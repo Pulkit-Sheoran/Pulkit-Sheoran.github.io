@@ -1,0 +1,21 @@
+title: Pulkit Sheoran
+tagline: Computational Cosmology · IACS Kolkata
+url: "pulkit-sheoran.github.io" # e.g. https://yourusername.github.io
+baseurl: ""
+
+# Social & academic links (leave blank to hide an icon automatically)
+orcid: "0009-0001-3072-0995"
+github_username: "Pulkit-Sheoran"
+google_scholar_url: "https://scholar.google.com/citations?user=rzU7kN4AAAAJ&hl=en"
+linkedin_username: "Pulkit Sheoran"
+arxiv_author_url: "https://arxiv.org/a/0009-0001-3072-0995.html"
+
+# Split email to keep bots from scraping a plain mailto link
+email_user: "pulkkitsheoran022[at]gmail.com"
+email_domain: "gmail.com"
+
+# Exclude source notes from published site
+exclude:
+  - README.md
+  - README.txt
+  - LICENSE.txt
