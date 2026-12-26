@@ -1,6 +1,6 @@
 /* === Dark Obsidian + Warm Cream Palette === */
 :root {
-  --bg-main: #121316;
+  --bg-main: #0e0f12;
   --bg-sidebar: #0b0c0e;
   --bg-surface: #191b1f;
   --bg-code: #23262d;
@@ -117,12 +117,14 @@ table th {
 #header {
   background-color: var(--bg-sidebar);
   background-image:
-    linear-gradient(180deg, rgba(11, 12, 14, 0.68) 0%, rgba(11, 12, 14, 0.90) 100%),
+    linear-gradient(180deg, rgba(11, 12, 14, 0.52) 0%, rgba(11, 12, 14, 0.72) 58%, rgba(11, 12, 14, 0.94) 100%),
+    linear-gradient(90deg, rgba(14, 15, 18, 0) 68%, rgba(14, 15, 18, 0.85) 100%),
     url("../../images/bg.jpg");
-  background-position: top left, center center;
-  background-repeat: no-repeat, no-repeat;
-  background-size: cover, cover;
-  border-right: 1px solid var(--border-subtle);
+  background-attachment: scroll, scroll, scroll;
+  background-position: top left, top left, center bottom;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-size: 100% 100%, 100% 100%, cover;
+  border-right: 1px solid rgba(236, 226, 208, 0.08);
 }
 
 #header .image.avatar {
@@ -229,17 +231,43 @@ table th {
 
 @media screen and (min-width: 981px) {
   #header {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 30%;
     min-width: 270px;
     max-width: 390px;
-    padding: 5.25em 2.75em 3em 2.75em;
+    height: 100vh;
+    height: 100dvh;
+    padding: 4em 2.75em 2.5em 2.75em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+
+  #header > .inner {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  #header > #footer {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    margin: 2em 0 0 0;
+    padding: 0;
   }
 
   #main {
     margin-left: clamp(270px, 30%, 390px);
     width: calc(100% - clamp(270px, 30%, 390px));
     max-width: 58rem;
+    min-height: 100vh;
     padding: 2.75em 4em 4em 4.5em;
+    box-sizing: border-box;
   }
 }
 
@@ -554,8 +582,16 @@ details.bibtex pre {
 }
 
 /* Mobile & tablet refinements */
+/* Mobile & tablet refinements */
 @media screen and (max-width: 980px) {
   #header {
+    background-image:
+      linear-gradient(180deg, rgba(11, 12, 14, 0.52) 0%, rgba(11, 12, 14, 0.9) 100%),
+      url("../../images/bg.jpg");
+    background-attachment: scroll, scroll;
+    background-position: top left, center center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 100%, cover;
     border-right: none;
     border-bottom: 1px solid var(--border-subtle);
   }
