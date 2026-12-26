@@ -590,6 +590,64 @@ details.bibtex pre {
   color: var(--accent-hover) !important;
 }
 
+/* Safety cap so images never overflow cards */
+.entry-item img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2 compact plots on top + 1 full-width wide plot below */
+.project-plots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 0.9rem 0;
+}
+
+.project-plots a.project-plot {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background-color: var(--bg-main);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-plots a.project-plot:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.project-plots a.project-plot img {
+  width: 100%;
+  display: block;
+  border-radius: 0;
+}
+
+.project-plots a.project-plot:not(.wide) {
+  aspect-ratio: 4 / 3;
+}
+
+.project-plots a.project-plot:not(.wide) img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.project-plots a.project-plot.wide {
+  grid-column: 1 / -1;
+}
+
+.project-plots a.project-plot.wide img {
+  height: auto;
+}
+
+@media screen and (max-width: 700px) {
+  .project-plots {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* === Responsive layout === */
 @media screen and (min-width: 981px) {
   #header {
