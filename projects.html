@@ -6,41 +6,64 @@ math: true
 ---
 
 <section id="two" class="first-section">
-  <h2>Research &amp; Technical Projects</h2>
+  <h2>Research Projects</h2>
   <p>Click any thumbnail to inspect figures in lightbox view.</p>
 
   <div class="row">
     <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/fesc_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/fesc_thumb.jpg' | relative_url }}" alt="Dynamical escape fraction modeling plot" />
+      <a href="{{ '/images/projects/thesis_full.jpg' | relative_url }}" class="image fit thumb">
+        <img src="{{ '/images/projects/thesis_thumb.jpg' | relative_url }}" alt="Master's thesis on Lyman-alpha and metal forests" />
       </a>
-      <h3>Dynamical $f_{\rm esc}$ &amp; 21-cm Forecasts</h3>
+      <h3>Master's Thesis: Reionization-Era Lyman-$\alpha$ &amp; Metal Forests</h3>
       <p>
-        Joint MCMC inference of redshift- and mass-dependent escape fractions
-        with <code>SimFast21</code> during the Epoch of Reionization (with Dr. Ankita Bera, UMD).
+        <strong>Jul 2026 – Present</strong> · IPMU, Japan (Remote) &amp; IACS, Kolkata<br />
+        Advisors: Dr. Enrico Garaldi &amp; Dr. Sumanta Chakraborty.<br />
+        Studying the physical properties of the Lyman-$\alpha$ and metal forests
+        in radiative-transfer simulations (THESAN) and observations using CLOUDY.
       </p>
       <div class="tag-row">
-        <span class="tag">SimFast21</span>
-        <span class="tag">MCMC</span>
-        <span class="tag">21-cm</span>
+        <span class="tag">THESAN</span>
+        <span class="tag">CLOUDY</span>
+        <span class="tag">Metal Forests</span>
       </div>
     </article>
 
     <article class="col-6 col-12-xsmall work-item">
       <a href="{{ '/images/projects/thesan_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/thesan_thumb.jpg' | relative_url }}" alt="THESAN simulation damping wing sightlines" />
+        <img src="{{ '/images/projects/thesan_thumb.jpg' | relative_url }}" alt="Damping wings in the Lyman-alpha forest" />
       </a>
-      <h3>Damping Wings &amp; Metal-Line Cross-Correlations</h3>
+      <h3>Damping Wings in the Lyman-$\alpha$ Forest</h3>
       <p>
-        Benchmarked Lyman-$\alpha$ damping wing stacks in <code>THESAN</code>; Master's thesis
-        extends galaxy–Ly$\alpha$ cross-correlations to metal absorption lines
-        (C&nbsp;II, C&nbsp;IV, Mg&nbsp;II, O&nbsp;I) at $z \sim 5.2$–$6$ using
-        <code>CLOUDY</code> and <code>Trident</code>.
+        <strong>May 2026 – Present</strong> · IPMU, Japan (Online)<br />
+        Advisor: Dr. Enrico Garaldi.<br />
+        Analysed THESAN lines of sight, halo catalogs, and the Galaxy Lyman-$\alpha$
+        Cross-Correlation (GaLaCC); wrote code to identify and stack spectral
+        troughs alongside neutral fraction, temperature, and photo-ionization rate.
       </p>
       <div class="tag-row">
         <span class="tag">THESAN</span>
-        <span class="tag">CLOUDY</span>
-        <span class="tag">Trident</span>
+        <span class="tag">GaLaCC</span>
+        <span class="tag">Ly-$\alpha$</span>
+      </div>
+    </article>
+
+    <article class="col-6 col-12-xsmall work-item">
+      <a href="{{ '/images/projects/fesc_full.jpg' | relative_url }}" class="image fit thumb">
+        <img src="{{ '/images/projects/fesc_thumb.jpg' | relative_url }}" alt="Photon escape fraction modeling plot" />
+      </a>
+      <h3>Photon Escape Fraction during Reionization</h3>
+      <p>
+        <strong>May 2025 – Present</strong> · University of Maryland (Online)<br />
+        Advisor: Dr. Ankita Bera.<br />
+        Fitted analytical EoR models (colossus) to neutral fraction, optical depth,
+        and emissivity data via large-scale MCMC (emcee) on PSC Bridges-2 (SLURM).
+        Integrated best-fit $f_{\mathrm{esc}}(z, M_h)$ parameters into SimFast21
+        for 21-cm brightness temperature and ionization history simulations.
+      </p>
+      <div class="tag-row">
+        <span class="tag">SimFast21</span>
+        <span class="tag">emcee</span>
+        <span class="tag">SLURM</span>
       </div>
     </article>
 
@@ -48,11 +71,14 @@ math: true
       <a href="{{ '/images/projects/qso_full.jpg' | relative_url }}" class="image fit thumb">
         <img src="{{ '/images/projects/qso_thumb.jpg' | relative_url }}" alt="Quasar SED fitting with CIGALE" />
       </a>
-      <h3>QSO Tracers &amp; SED Fitting</h3>
+      <h3>Quasar SED Fitting</h3>
       <p>
-        Investigated Quasi-Stellar Objects as tracers of large-scale structure and
-        performed spectral energy distribution fitting with <code>CIGALE</code>
-        (mentored by Dr. Shadab Alam, TIFR).
+        <strong>May – Aug 2024</strong> · TIFR, Mumbai<br />
+        Advisor: Dr. Shadab Alam.<br />
+        Modeled quasar spectral energy distributions from broadband photometry with
+        CIGALE, derived stellar mass and SFR, inspected $\chi^2$ and residual
+        plots, and studied galaxy evolution via parameter estimation and population
+        analysis.
       </p>
       <div class="tag-row">
         <span class="tag">CIGALE</span>
@@ -60,21 +86,43 @@ math: true
         <span class="tag">SED</span>
       </div>
     </article>
+  </div>
+</section>
 
-    <article class="col-6 col-12-xsmall work-item">
-      <a href="{{ '/images/projects/gaia_full.jpg' | relative_url }}" class="image fit thumb">
-        <img src="{{ '/images/projects/gaia_thumb.jpg' | relative_url }}" alt="Gaia color-magnitude diagram capstone" />
-      </a>
-      <h3><em>Gaia</em> Stellar Kinematics Capstone</h3>
+<section>
+  <h2>Training Programs &amp; Capstone Projects</h2>
+  <ul class="entry-list">
+    <li class="entry-item">
+      <h3>BRICS Astronomy – IDIA Data Analytics Training Program</h3>
+      <div class="entry-meta">May – July 2025 · Final Capstone Score: <strong>94%</strong></div>
       <p>
-        Color-magnitude diagram analysis and proper-motion filtering of <em>Gaia</em>
-        catalog data completed for the BRICS Astronomy – IDIA Data Analytics Training Program.
+        Analysed <em>Gaia</em> astrometric and photometric datasets to construct
+        Color-Magnitude Diagrams (CMDs), evaluate stellar proper motions, and map
+        the kinematic disk structure of the Milky Way in galactic coordinates.
+        Built cleaning and visualization pipelines with NumPy, pandas, and matplotlib.
       </p>
       <div class="tag-row">
         <span class="tag">Gaia</span>
-        <span class="tag">AstroPy</span>
-        <span class="tag">Data Analysis</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">pandas</span>
       </div>
-    </article>
-  </div>
+    </li>
+
+    <li class="entry-item">
+      <h3>Python4Physics REYES — Remote Experience for Young Engineers &amp; Scientists</h3>
+      <div class="entry-meta">June – July 2025 · University of California, Berkeley</div>
+      <p>
+        Explored the Standard Model, CMB, gravitational waves, and dark matter
+        detection (including researcher lectures on LIGO, South Pole CMB
+        experiments, and axion detection). Practised scientific Python (histograms,
+        curve fitting, optimization, ODE solvers) and simulated the Ising model
+        to study magnetic interactions, spin symmetries, and energy configurations.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">Ising Model</span>
+        <span class="tag">CMB</span>
+      </div>
+    </li>
+  </ul>
 </section>
