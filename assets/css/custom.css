@@ -590,6 +590,23 @@ details.bibtex pre {
   color: var(--accent-hover) !important;
 }
 
+/* Match Maryland card text & spacing to other .entry-item cards */
+.entry-item.work-item {
+  margin-bottom: 1.15rem;
+}
+
+.entry-item.work-item h3 {
+  font-size: 1.15em;
+  margin: 0 0 0.35rem 0;
+}
+
+.entry-item.work-item p {
+  color: var(--text-primary);
+  font-size: 1em;
+  line-height: 1.62;
+  margin-bottom: 0.5rem;
+}
+
 /* Safety cap so images never overflow cards */
 .entry-item img {
   max-width: 100%;
