@@ -224,51 +224,9 @@ table th {
   border-bottom: none;
 }
 
-/* Right main area — balanced desktop proportions */
+/* Right main area */
 #main {
   background-color: var(--bg-main);
-}
-
-@media screen and (min-width: 981px) {
-  #header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 30%;
-    min-width: 270px;
-    max-width: 390px;
-    height: 100vh;
-    height: 100dvh;
-    padding: 4em 2.75em 2.5em 2.75em;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    overflow-y: auto;
-    box-sizing: border-box;
-  }
-
-  #header > .inner {
-    width: 100%;
-    flex: 0 0 auto;
-  }
-
-  #header > #footer {
-    position: relative;
-    left: auto;
-    bottom: auto;
-    width: 100%;
-    margin: 2em 0 0 0;
-    padding: 0;
-  }
-
-  #main {
-    margin-left: clamp(270px, 30%, 390px);
-    width: calc(100% - clamp(270px, 30%, 390px));
-    max-width: 58rem;
-    min-height: 100vh;
-    padding: 2.75em 4em 4em 4.5em;
-    box-sizing: border-box;
-  }
 }
 
 #main > section {
@@ -470,7 +428,39 @@ input[type="submit"].primary:hover {
   background-color: rgba(229, 209, 166, 0.1);
 }
 
-/* Collapsible BibTeX block */
+/* Side-by-side portrait cover inside an entry card */
+.entry-item.has-cover {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.magazine-cover-link {
+  flex: 0 0 185px;
+  display: block;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.magazine-cover-link:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.magazine-cover-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.entry-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Collapsible BibTeX / inline video drawer */
 details.bibtex {
   margin-top: 0.85rem;
 }
@@ -494,6 +484,25 @@ details.bibtex pre {
   color: var(--text-primary);
   font-size: 0.78em;
   line-height: 1.5;
+}
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--bg-main);
+}
+
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* Selected Highlights on Home — locked date column */
@@ -581,7 +590,7 @@ details.bibtex pre {
   color: var(--accent-hover) !important;
 }
 
-/* Mobile & tablet refinements */
+/* === Responsive layout === */
 @media screen and (min-width: 981px) {
   #header {
     position: fixed;
@@ -639,5 +648,57 @@ details.bibtex pre {
 
   #main > section.first-section {
     margin-top: 1.6em;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  #header {
+    background-image:
+      linear-gradient(180deg, rgba(14, 15, 18, 0.50) 0%, rgba(14, 15, 18, 0.92) 100%),
+      url("../../images/bg.jpg");
+    background-attachment: scroll, scroll;
+    background-position: top left, center center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 100%, cover;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  #footer .icons {
+    justify-content: center;
+  }
+
+  #main {
+    padding-top: 2em;
+  }
+
+  .site-nav {
+    gap: 0.5rem 1.05rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .highlights-list li {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .cv-frame {
+    height: 460px;
+  }
+
+  .entry-item.has-cover {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .magazine-cover-link {
+    flex: none;
+    width: 180px;
   }
 }
